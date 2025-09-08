@@ -1,0 +1,280 @@
+@import url('https://fonts.cdnfonts.com/css/poppins');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+}
+
+*::selection{
+    color: #fff;
+    background-color: #000;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: #F7F7F7;
+}
+
+#nav{
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    z-index: 99;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 14px;
+}
+
+#nav #nav-part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+#links{
+    padding: 10px;
+}
+
+#nav-part1{
+    /* background-color: red; */
+    height: 82px;
+    overflow: hidden;
+}
+
+#nav-part1 svg{
+    display: block;
+}
+
+#nav-part2 #links a{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+    margin: 0 20px;
+}
+
+#icons{
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #F7F7F7;
+}
+
+#nav-part2 #icons i{
+    font-size: 18px;
+    margin: 0 20px;
+    font-weight: 100;
+}
+
+#cursor{
+    height: 150px;
+    width: 150px;
+    background-color: blanchedalmond;
+    border-radius: 50%;
+    position: fixed;
+    transform: translate(-50%,-50%) scale(0);
+    pointer-events: none;
+    /* mix-blend-mode:luminosity;  key effect */
+}
+
+#page1{
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 0 1vw;
+    padding-top: 26vh;
+}
+
+#page1 h1{
+    font-size: 15vw;
+    font-family: 'Poppins';
+    line-height: 12vw;
+}
+
+#video-container{
+    height: 100vh;
+    width: 100%;
+    background-color: grey;
+    margin-top: 1vw;
+    position: relative;
+}
+
+#video-container-in{
+    height: 100vh;
+    width: 100%;
+    background-color: grey;
+    margin-top: 1vw;
+    position: relative;
+}
+
+
+#video-container video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#video-container #play{
+    padding: 2.5vw 2vw;
+    background-color: black;
+    color: #fff;
+    font-size: 1.5vw;
+    /* position: fixed; */
+    position: absolute;
+    text-transform: uppercase;
+    font-family: 'Poppins';
+    border-radius: 50%;
+    opacity: 0;
+    scale: 0;
+}
+
+#page2{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 3vw 1vw;
+    margin: 3vw 0vw 3vw 0vw;
+    justify-content: space-between;
+}
+
+#page2 .elem{
+    height: 100vh;
+    width: 31%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#page2 .elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: 1.1;
+}
+
+.elem .dets{
+    height: 50px;
+    width: 80%;
+    border-radius: 50px;
+    position: absolute;
+    background-color: #F7F7F7;
+    /* top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%); */
+    z-index: 5;
+    opacity: 0;
+    scale: 0;
+}
+
+#page3{
+    height: 120vh;
+    width: 100%;
+    position: relative;
+    padding: 3vw 1vw;
+    margin: 3vw 0vw 3vw 0vw; 
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    /* background-color: #F7F7F7; */
+}
+
+.child{
+    height: 55vh;
+    width: 38vw;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.child img{
+    height: 100%;
+    position: relative;
+}
+
+/* #page3{
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 0 1vw;
+    padding-top: 26vh;
+} */
+
+
+@media (max-width:600px){
+    #page1{
+    width: 100%;
+    padding: 0 1vw;
+    padding-top: 26vh;
+}
+    #page1 h1{
+    font-size: 15vw;
+    line-height: 12vw;
+}
+    #video-container{
+    height: 35vh;
+    margin-top: 3vw;
+}
+    #video-container-in{
+    height: 35vh;
+    margin-top: 1vw;
+}
+#video-container #play{
+    padding: 2.5vw 2vw;
+    background-color: black;
+    color: #fff;
+    font-size: 1.5vw;
+    /* position: fixed; */
+    position: absolute;
+    text-transform: uppercase;
+    font-family: 'Poppins';
+    border-radius: 50%;
+    opacity: 1;
+    scale: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#page2{
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3vw 1vw;
+    margin: 3vw 0vw 3vw 0vw;
+    justify-content: space-between;
+}
+
+#page2 .elem{
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 3vw;
+}
+
+#page2 .elem img{
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+    scale: 1.1;
+}
+
+#page3{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+}
+}
